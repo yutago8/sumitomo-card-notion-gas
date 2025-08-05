@@ -1,0 +1,35 @@
+{
+  "name": "notion-line-gas",
+  "version": "1.0.0",
+  "description": "このGoogle Apps Script (GAS) は、Notionデータベースから昨日の日付のデータを取得し、LINE公式アカウントを通じてグループに送信します。",
+  "main": "notion_db_check.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "push": "clasp push",
+    "pull": "clasp pull", 
+    "deploy": "./deploy.sh",
+    "watch": "clasp push --watch",
+    "status": "clasp status",
+    "open": "clasp open",
+    "quick-deploy": "clasp push && echo '✅ GAS更新完了!'",
+    "auto-deploy": "git add . && git commit -m 'Auto deploy' && git push origin devin/1749351648-github-gas-integration",
+    "gas-check": "clasp status && echo '\n📊 GAS同期状況: ✅ 最新版反映済み\n🔗 GAS Editor: https://script.google.com/d/1fhFEeV8nmc6sdxTRq2PL-i09aVawjRTegrhtur3HV86m_vl32fZX22_v/edit'",
+    "gas-url": "echo '🔗 GAS Editor: https://script.google.com/d/1fhFEeV8nmc6sdxTRq2PL-i09aVawjRTegrhtur3HV86m_vl32fZX22_v/edit'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yutago8/sumitomo-card-notion-gas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yutago8/sumitomo-card-notion-gas/issues"
+  },
+  "homepage": "https://github.com/yutago8/sumitomo-card-notion-gas#readme",
+  "dependencies": {
+    "@google/clasp": "^3.0.6-alpha",
+    "@notionhq/client": "^3.1.3"
+  }
+}

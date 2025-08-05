@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# OS generated files
+.DS_Store
+*.eml
+*.html
+
+# Google Apps Script  
+.clasp.json
+
+# Git config with tokens
+.gitconfig
+
+# Temporary files
+*.tmp
+*.temp
